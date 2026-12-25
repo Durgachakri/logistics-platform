@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /customer/
+Disallow: /driver/
 
 Sitemap: https://shipora-logistics.vercel.app/sitemap.xml

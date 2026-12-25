@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shipora-logistics.vercel.app/sitemap.xml
